@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://marienoiraudeau-a11y.github.io/elevage-de-chambord/sitemap.xml
