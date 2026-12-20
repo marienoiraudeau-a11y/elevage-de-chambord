@@ -5902,9 +5902,7 @@ window.DATA={
    "videos": [
     "vidéos/nuage.1.mpa"
    ],
-   "onglets": [
-    "vendre"
-   ],
+   "onglets": [],
    "photo": "",
    "pere": "topinambour",
    "mere": "khiva-de-chambord",
