@@ -9300,5 +9300,32 @@ window.DATA={
    "resultats": [],
    "photo": ""
   }
+ },
+ "accueil": {
+  "intro": [
+   "L'Élevage de Chambord se situe dans les Deux-Sèvres au lieu dit Chambord. Anne Noiraudeau élève depuis plus de 20 ans des poneys français de selle (PFS) à destination de haut niveau en saut d'obstacle. Ainsi, l'Elevage de Chambord, élève des poneys de sport et les accompagnent tout au long de leur parcours, de la naissance à la compétition. Chaque poney est issu d'origines séléctionnées avec soin."
+  ],
+  "prestations": [
+   {
+    "titre": "Vente de poneys",
+    "texte": "Des poneys de sport de tous âges, issus de notre élevage, à découvrir avec leurs origines et leurs performances. Contactez-nous pour les voir et les essayer.",
+    "lien": "vendre",
+    "lt": "Voir les poneys à vendre"
+   },
+   {
+    "titre": "Valorisation en compétition",
+    "texte": "Nous valorisons nos poneys en concours pour révéler leur potentiel, jusqu'aux finales nationales. Leurs résultats figurent sur chaque fiche.",
+    "lien": "phares",
+    "lt": "Voir nos poneys phares"
+   },
+   {
+    "titre": "Pension",
+    "texte": "Pension pré\nPension pré-box\nPension travail"
+   },
+   {
+    "titre": "Location de carrières",
+    "texte": "Nos carrières sont disponibles à la location pour vos entraînements, stages ou concours. Contactez-nous pour les conditions et les disponibilités."
+   }
+  ]
  }
 };
