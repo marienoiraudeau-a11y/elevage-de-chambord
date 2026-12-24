@@ -9343,25 +9343,43 @@ window.DATA={
     "titre": "Carrière 60×40",
     "texte": "Une carrière de 60 × 40 m pour le travail et l'entraînement des poneys et chevaux.",
     "note": "Location possible de la carrière : 10 €",
-    "photo": "photos/carriere.jpg"
+    "photo": "photos/carriere.jpg",
+    "grand": false
    },
    {
     "titre": "Rond d'Havrincourt",
     "texte": "Un rond d'Havrincourt pour le travail des poneys et chevaux.",
     "note": "",
-    "photo": "photos/rond.jpg"
+    "photo": "photos/rond.jpg",
+    "grand": false
    },
    {
     "titre": "Boxes",
     "texte": "Des boxes pour la pension pré-box et la pension travail, avec sorties au paddock tous les jours.",
     "note": "",
-    "photo": ""
+    "photo": "",
+    "grand": false
    },
    {
     "titre": "Prés et paddocks",
     "texte": "Des prés pour la pension pré élevage et des paddocks pour les sorties quotidiennes.",
     "note": "",
-    "photo": ""
+    "photo": "",
+    "grand": false
+   },
+   {
+    "titre": "Club a housse",
+    "texte": "Un club a house à la disposition des cavaliers.",
+    "note": "",
+    "photo": "photos/clubhouse.jpg",
+    "grand": false
+   },
+   {
+    "titre": "Sellerie",
+    "texte": "Une sellerie pour ranger le matériel des cavaliers et des chevaux.",
+    "note": "",
+    "photo": "photos/sellerie.jpg",
+    "grand": false
    }
   ]
  }
