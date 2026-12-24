@@ -9302,29 +9302,66 @@ window.DATA={
   }
  },
  "accueil": {
+  "fond": "photos/accueil.jpg",
   "intro": [
    "L'Élevage de Chambord se situe dans les Deux-Sèvres au lieu dit Chambord. Anne Noiraudeau élève depuis plus de 20 ans des poneys français de selle (PFS) à destination de haut niveau en saut d'obstacle. Ainsi, l'Elevage de Chambord, élève des poneys de sport et les accompagnent tout au long de leur parcours, de la naissance à la compétition. Chaque poney est issu d'origines séléctionnées avec soin."
   ],
-  "prestations": [
+  "pensions": [
    {
-    "titre": "Vente de poneys",
-    "texte": "Des poneys de sport de tous âges, issus de notre élevage, à découvrir avec leurs origines et leurs performances. Contactez-nous pour les voir et les essayer.",
-    "lien": "vendre",
-    "lt": "Voir les poneys à vendre"
+    "titre": "Pension pré",
+    "texte": [
+     "Pension pré élevage"
+    ],
+    "tarif": "150 € TTC",
+    "photo": "photos/pension-pre.jpg"
    },
    {
-    "titre": "Valorisation en compétition",
-    "texte": "Nous valorisons nos poneys en concours pour révéler leur potentiel, jusqu'aux finales nationales. Leurs résultats figurent sur chaque fiche.",
-    "lien": "phares",
-    "lt": "Voir nos poneys phares"
+    "titre": "Pension pré-box",
+    "texte": [
+     "Pension pré-box simple et sorties au paddock tous les jours",
+     "Rond d'Havrincourt",
+     "Carrière 60x40"
+    ],
+    "tarif": "280 € TTC",
+    "photo": "photos/pension-pre-box.jpg"
    },
    {
-    "titre": "Pension",
-    "texte": "Pension pré\nPension pré-box\nPension travail"
+    "titre": "Pension travail",
+    "texte": [
+     "Pension pré-box",
+     "2 à 3 séances par semaine et sorties au paddock tous les jours",
+     "Sorties en concours",
+     "Rond d'Havrincourt",
+     "Carrière 60x40"
+    ],
+    "tarif": "350 € TTC",
+    "photo": "photos/pension-travail.jpg"
+   }
+  ],
+  "installations": [
+   {
+    "titre": "Carrière 60×40",
+    "texte": "Une carrière de 60 × 40 m pour le travail et l'entraînement des poneys et chevaux.",
+    "note": "Location possible de la carrière : 10 €",
+    "photo": "photos/carrière.jpg"
    },
    {
-    "titre": "Location de carrières",
-    "texte": "Nos carrières sont disponibles à la location pour vos entraînements, stages ou concours. Contactez-nous pour les conditions et les disponibilités."
+    "titre": "Rond d'Havrincourt",
+    "texte": "Un rond d'Havrincourt pour le travail des poneys et chevaux.",
+    "note": "",
+    "photo": ""
+   },
+   {
+    "titre": "Boxes",
+    "texte": "Des boxes pour la pension pré-box et la pension travail, avec sorties au paddock tous les jours.",
+    "note": "",
+    "photo": ""
+   },
+   {
+    "titre": "Prés et paddocks",
+    "texte": "Des prés pour la pension pré élevage et des paddocks pour les sorties quotidiennes.",
+    "note": "",
+    "photo": ""
    }
   ]
  }
