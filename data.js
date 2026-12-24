@@ -9343,13 +9343,13 @@ window.DATA={
     "titre": "Carrière 60×40",
     "texte": "Une carrière de 60 × 40 m pour le travail et l'entraînement des poneys et chevaux.",
     "note": "Location possible de la carrière : 10 €",
-    "photo": "photos/carrière.jpg"
+    "photo": "photos/carriere.jpg"
    },
    {
     "titre": "Rond d'Havrincourt",
     "texte": "Un rond d'Havrincourt pour le travail des poneys et chevaux.",
     "note": "",
-    "photo": ""
+    "photo": "photos/rond.jpg"
    },
    {
     "titre": "Boxes",
