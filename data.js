@@ -114,24 +114,41 @@ window.DATA={
   "sable-noir-dousud": {
    "nom": "Sable Noir Dousud",
    "sexe": "Étalon",
-   "naissance": "",
-   "race": "",
-   "robe": "",
-   "taille": "",
+   "naissance": "1984",
+   "race": "Welsh Cob",
+   "robe": "Noir pangaré",
+   "taille": "1m45",
    "pere": "glandenys-country-swell",
    "mere": "fronarth-ballerina",
    "onglets": [],
-   "bpo": null,
+   "bpo": 6.92,
    "ipo": 146,
    "presentation": "",
    "resultats": [],
    "photo": "",
    "national": [],
-   "production": [],
+   "production": [
+    "Nanour de l'Ilatte : IPO 164/08, 17ème du championnat de France As Elite, CSIP",
+    "Koka d'Almy : IPO 163/10",
+    "Halloween Jazz : IPO 137/02",
+    "Pia de Cabue : IPO 137/10, IPC 128/11, 12ème du championnat de France D3 Excellence CSO",
+    "Mefitoi de Charmant : ISO 136/11, 1m25",
+    "Actarus de l'Ilatte : IPC 134/15, IPO 122/17, 5ème du championnat de France P1D CCE à 5 ans",
+    "Phenomene des Morins : IPO 134/14, vice-championne de France Club 2",
+    "Neptune de Re : IPO 133/11, D1",
+    "Nickname Winner : IPO 131/11, D2",
+    "Aluna de Bannes : IPO 131/18",
+    "Mamours des Loges : ISO 131/08",
+    "Oural des Chouans : IPO 130/15, 13ème du championnat de France As 2",
+    "Lune de Mai de Danlot : IPO 130/08"
+   ],
    "monte": [],
-   "mention": "",
+   "mention": "Améliorateur",
    "galerie": [],
-   "videos": []
+   "videos": [],
+   "pace": null,
+   "gen_mere": [],
+   "gen_pere": []
   },
   "romeo-de-chambord": {
    "nom": "Roméo de Chambord",
@@ -2664,7 +2681,18 @@ window.DATA={
    "ipo": null,
    "presentation": "",
    "resultats": [],
-   "photo": ""
+   "photo": "",
+   "pace": null,
+   "national": [],
+   "production": [
+    "Son unique produit est Kantje's Ronaldo"
+   ],
+   "monte": [],
+   "mention": "",
+   "gen_mere": [],
+   "gen_pere": [],
+   "galerie": [],
+   "videos": []
   },
   "oosthoek-s-sportsman": {
    "nom": "Oosthoek's Sportsman",
@@ -4807,18 +4835,19 @@ window.DATA={
    "photo": "",
    "national": [],
    "production": [
-    "Crocus des Landes : IPC 151/21, As CCE",
-    "Cash des Lecheres : IPO 142/21, As 2",
-    "Cabriole de la Barre : IPO 157/26",
     "Eureka d'Ar Cus : IPO 158/21, 3ème championnat de France As Elite",
-    "Guinness Ar Tur : IPO 154/21"
+    "Cabriole de la Barre : IPO 157/26",
+    "Guinness Ar Tur : IPO 154/21",
+    "Crocus des Landes : IPC 151/21, As Elite CCE",
+    "Cash des Lecheres : IPO 142/21, As 2"
    ],
    "monte": [],
    "mention": "Améliorateur",
    "gen_mere": [],
    "gen_pere": [],
    "galerie": [],
-   "videos": []
+   "videos": [],
+   "pace": null
   },
   "no-limit-de-chambord": {
    "nom": "No Limit de Chambord",
@@ -7046,7 +7075,7 @@ window.DATA={
    "pere": "sandro",
    "mere": "wiadora",
    "onglets": [],
-   "bpo": null,
+   "bpo": 10.97,
    "ipo": null,
    "presentation": "",
    "resultats": [
@@ -7058,13 +7087,22 @@ window.DATA={
    ],
    "photo": "",
    "national": [],
-   "production": [],
+   "production": [
+    "Valentino du Soleil : ISO 152/21, 1m50",
+    "Ramouncho de Gree : ISO 152/14, 1m40",
+    "Azur Rumel : ISO 147/21, 1m30",
+    "Diakonia du Ventel : ISO 146/21, 1m45",
+    "Bandro Boy de Bethune : ISO 144/17, 1m40",
+    "Vivaldi d'Euskadi : ISO 142/19, 1m40",
+    "Balaka du Parc : ISO 141/23, 1m35"
+   ],
    "monte": [],
-   "mention": "",
+   "mention": "Améliorateur",
    "gen_mere": [],
    "gen_pere": [],
    "galerie": [],
-   "videos": []
+   "videos": [],
+   "pace": null
   },
   "queen-sympatico-tilia": {
    "nom": "Queen Sympatico Tilia",
@@ -8660,18 +8698,33 @@ window.DATA={
   "sandro": {
    "nom": "Sandro",
    "sexe": "Étalon",
-   "naissance": "",
-   "race": "",
-   "robe": "",
-   "taille": "",
+   "naissance": "1974",
+   "race": "HOLST",
+   "robe": "homozygote noir",
+   "taille": "1m70",
    "pere": "",
    "mere": "",
    "onglets": [],
-   "bpo": null,
+   "bpo": -5.9,
    "ipo": null,
    "presentation": "",
    "resultats": [],
-   "photo": ""
+   "photo": "",
+   "pace": null,
+   "national": [],
+   "production": [
+    "Sakrobat : ISO 159/01",
+    "Narcotic of Coco : ISO 150/11, 1m40",
+    "Mandra de Gruse : ISO 128/09",
+    "Lady Sandro de l'Aloe : ISO 126/04",
+    "Sceau d'Or Z : ISO 123/09"
+   ],
+   "monte": [],
+   "mention": "Médiocre",
+   "gen_mere": [],
+   "gen_pere": [],
+   "galerie": [],
+   "videos": []
   },
   "wiadora": {
    "nom": "Wiadora",
