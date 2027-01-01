@@ -201,10 +201,10 @@ const lines=a=>a.map(x=>{x=String(x);const i=x.indexOf(' : ');return '<div class
 function gen(k,f,t,lab){if((H[k]['gen_'+f]||[]).length)return card(t,lines(H[k]['gen_'+f]));const p=H[k][f];if(!p||!H[p])return '';
  const l=Object.keys(H).filter(c=>c!==k&&H[c][f]===p).sort((a,b)=>year(a).localeCompare(year(b)));
  return l.length?card(t,'<p class="meta">Autres produits de '+esc(H[p].nom)+'</p>'+l.map(c=>entry(c,p)).join('')):'';}
-function genPat(k){if((H[k].gen_pere||[]).length)return card('Génétique paternelle',lines(H[k].gen_pere));const p=H[k].pere;if(!p||!H[p])return '';const items=[];
+function genPar(k,f,t){if((H[k]['gen_'+f]||[]).length)return card(t,lines(H[k]['gen_'+f]));const p=H[k][f];if(!p||!H[p])return '';const items=[];
  (H[p].production||[]).forEach(x=>{x=String(x);if(/de chambord/i.test(x))return;const m=x.match(/^([^(,:]+?)\s*([(,:].*)?$/),c=m&&slug(m[1]);if(c&&H[c]&&shown(c))return;
   const i=x.indexOf(' : ');items.push('<div class="sib">'+(i>0?'<strong>'+esc(x.slice(0,i))+'</strong>'+row('Info',x.slice(i+3)):'<span>'+esc(x)+'</span>')+'</div>')});
- return items.length?card('Génétique paternelle','<p class="meta">Production de '+esc(H[p].nom)+'</p>'+items.join('')):'';}
+ return items.length?card(t,'<p class="meta">Production de '+esc(H[p].nom)+'</p>'+items.join('')):'';}
 function video(u){const y=u.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/|live\/))([\w-]{11})/);
  const out='<a href="'+esc(u)+'" target="_blank" rel="noopener">Ouvrir la vidéo</a>';
  if(/\.(jpe?g|png|webp|gif|avif)$/i.test(u)&&!/^[a-z]+:/i.test(u))return '<figure><a href="#" data-zoom="1"><img loading="lazy" src="'+esc(encodeURI(u))+'" alt=""></a></figure>';
@@ -239,7 +239,7 @@ function route(){const [r,k]=location.hash.slice(1).split('/'),m=$('main');const
   +(h.presentation?card('Présentation','<p>'+esc(h.presentation)+'</p>'):'')
   +((h.resultats||[]).length||(h.national||[]).length?card('Résultats',ul([...(h.resultats||[]),...(h.national||[])])):'')
   +(h.mention||(h.monte||[]).length?card('Conditions de monte',(h.mention?'<p><strong>Mention :</strong> '+esc(h.mention)+'</p>':'')+((h.monte||[]).length?ul(h.monte):'')):'')
-  +production(k)+gen(k,'mere','Génétique maternelle')+genPat(k)+'</div></div>'+medias(h);scrollTo(0,0);return;}
+  +production(k)+(genPar(k,'mere','Génétique maternelle')||gen(k,'mere','Génétique maternelle'))+genPar(k,'pere','Génétique paternelle')+'</div></div>'+medias(h);scrollTo(0,0);return;}
  if(!tab){accueil(m);if(r==='pensions'&&$('pensions'))$('pensions').scrollIntoView();else scrollTo(0,0);return}
  const t=tab;$('h1').innerHTML='Élevage <span class="gold">de Chambord</span>';$('hp').textContent="Poneys de sport de l'élevage de Chambord : origines, résultats en compétition et production.";
  const l=Object.keys(H).filter(c=>H[c].onglets.includes(t[0])).sort((a,b)=>H[a].nom.localeCompare(H[b].nom,'fr'));
